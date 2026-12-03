@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "name": "Демонстрационная сводка JS",
+  "description": "Вымышленные данные, без сети и зависимостей",
+  "runtime": "node",
+  "entry": "index.js",
+  "fields": [{"name":"period","label":"Дней","kind":"number","required":true,"default":7}],
+  "env_fields": [{"name":"REGION","label":"Регион","description":"Вымышленное значение","secret":false,"default":"demo"}],
+  "dependencies": {"npm":false,"requirements":null}
+}

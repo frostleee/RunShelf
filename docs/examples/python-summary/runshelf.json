@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "name": "Демонстрационная сводка Python",
+  "description": "Вымышленные данные, без сети и зависимостей",
+  "runtime": "python",
+  "entry": "main.py",
+  "fields": [{"name":"period","label":"Дней","kind":"number","required":true,"default":7}],
+  "env_fields": [],
+  "dependencies": {"npm":false,"requirements":null}
+}
